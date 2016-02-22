@@ -1,1 +1,1 @@
-Hello footer
+Visit our site @ [SourceCode.Community](http://SourceCode.Community)
