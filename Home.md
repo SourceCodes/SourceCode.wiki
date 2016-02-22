@@ -6,4 +6,5 @@ Welcome to SourceCode's Wiki
  - [Infractions](Infractions)
  - [Miscellaneous](Miscellaneous)
  - [Donating](Donations)
+ - [Rules](Rules)
  - [Credits](Credits)
