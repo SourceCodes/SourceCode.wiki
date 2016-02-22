@@ -5,3 +5,5 @@ Welcome to SourceCode's Wiki
  - [Store](Store)
  - [Infractions](Infractions)
  - [Extra](Extra)
+ - [Donating](Donations)
+ - [Credits](Credits)
